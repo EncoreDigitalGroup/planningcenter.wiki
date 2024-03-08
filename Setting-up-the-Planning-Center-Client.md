@@ -1,3 +1,5 @@
+# Setting up the Planning Center Client
+
 At the top of your file, add the following code:
 
 ```php
